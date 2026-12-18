@@ -1,16 +1,38 @@
-# React + Vite
+# Vexora
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React sidebar UI experiment — a collapsible, theme-aware sidebar of the kind used in AI chat products, built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Collapsible sidebar (icon rail when closed, full panel when open)
+- Dark and light theme toggle
+- Hover states on the logo/toggle area
+- New Chat button and navigation items with Font Awesome icons
+- Smooth width and colour transitions
 
-## React Compiler
+## Status
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Work in progress. The app currently renders the sidebar component; the main content area is not built yet.
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Vite
+- Tailwind CSS 4
+- Font Awesome
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Project structure
+
+```text
+src/
+  App.jsx                 App entry — renders the sidebar
+  components/Sidebar.jsx  Collapsible, theme-aware sidebar
+  assets/                 Logo and images
+```
